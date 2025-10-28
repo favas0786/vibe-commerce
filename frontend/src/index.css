@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #007bff;
+  --primary-dark: #0056b3;
+  --primary-light: #e6f2ff;
+  
+  --success-color: #28a745;
+  --success-dark: #218838;
+  
+  --danger-color: #dc3545;
+  --danger-light: #fbebee;
+
+  --text-dark: #212529;
+  --text-light: #6c757d;
+  
+  --background-color: #f8f9fa;
+  --component-bg: #ffffff;
+  --border-color: #eaeaea;
+}
+
+body {
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--background-color);
+  margin: 0;
+  padding: 0;
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+main {
+  display: block;
+}
+
+.page-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.checkout-nav-button {
+  text-align: right;
+  margin-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.checkout-nav-button button {
+  background-color: var(--success-color);
+  color: white;
+  border: none;
+  padding: 0.85rem 1.75rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.checkout-nav-button button:hover {
+  background-color: var(--success-dark);
+}
